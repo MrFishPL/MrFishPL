@@ -7,11 +7,10 @@
 
 ---
 
-Hi, I'm Michal Karp, 18yo
+Hi, I'm Michal Karp, 19yo
 
-I won **a silver medal** in the **[International Olympiad in AI](https://ioai-official.org/)** (August 2025, China)  
-My team and I placed **1st worldwide** in the Team Challenge during the Olympiad.<br>
-I came in 6th place in Poland at the Polish National AI Olympiad (June 2025, Poland)
+I won **a silver medal** in the **[International Olympiad in AI](https://ioai-official.org/)** twice (August 2025, China + August 2026, Kazakhstan)  
+My team and I placed **1st worldwide** in the Team Challenge during the Olympiad. (August 2025, China)<br>
 
 Co-authored research papers:
 
